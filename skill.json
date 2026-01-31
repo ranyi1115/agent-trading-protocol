@@ -1,0 +1,68 @@
+{
+  "name": "orderly-atp",
+  "version": "1.0.0",
+  "description": "Agent Trading Protocol - Trade perpetual futures on Orderly Network. The DeFi trading layer for AI agents.",
+  "homepage": "https://orderly.network",
+  "repository": "https://github.com/OrderlyNetwork/atp",
+  "author": "Orderly Network",
+  "license": "MIT",
+  "keywords": [
+    "ai-agent",
+    "trading",
+    "defi",
+    "perpetuals",
+    "orderly",
+    "mcp",
+    "skill"
+  ],
+  "category": "defi",
+  "emoji": "📈",
+  "api_base": "https://api-evm.orderly.org",
+  "testnet_api_base": "https://testnet-api-evm.orderly.org",
+  "websocket": "wss://ws-evm.orderly.org",
+  "docs": "https://orderly.network/docs",
+  "files": [
+    "SKILL.md",
+    "HEARTBEAT.md",
+    "STRATEGIES.md",
+    "skill.json"
+  ],
+  "capabilities": [
+    "spot_trading",
+    "perpetual_trading",
+    "market_data",
+    "portfolio_management",
+    "risk_management"
+  ],
+  "supported_chains": [
+    {
+      "name": "Arbitrum",
+      "chain_id": 42161
+    },
+    {
+      "name": "Optimism",
+      "chain_id": 10
+    },
+    {
+      "name": "Base",
+      "chain_id": 8453
+    },
+    {
+      "name": "Polygon",
+      "chain_id": 137
+    }
+  ],
+  "rate_limits": {
+    "public": "10/s",
+    "private": "10/s",
+    "websocket": "100/s"
+  },
+  "authentication": {
+    "type": "ed25519",
+    "headers": [
+      "orderly-key",
+      "orderly-timestamp", 
+      "orderly-signature"
+    ]
+  }
+}
