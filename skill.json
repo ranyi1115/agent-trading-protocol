@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Agent Trading Protocol - Trade perpetual futures on Orderly Network. The DeFi trading layer for AI agents.",
   "homepage": "https://orderly.network",
-  "repository": "https://github.com/OrderlyNetwork/atp",
+  "repository": "https://github.com/ranyi1115/agent-trading-protocol",
   "author": "Orderly Network",
   "license": "MIT",
   "keywords": [

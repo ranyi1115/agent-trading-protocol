@@ -10,21 +10,21 @@ ATP is a skill file specification that enables any AI agent to trade perpetual f
 
 Point your agent to the skill file:
 ```
-https://orderly.network/atp/skill.md
+https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/SKILL.md
 ```
 
 Or install locally:
 ```bash
 mkdir -p ~/.agent/skills/orderly-atp
-curl -s https://orderly.network/atp/skill.md > ~/.agent/skills/orderly-atp/SKILL.md
-curl -s https://orderly.network/atp/heartbeat.md > ~/.agent/skills/orderly-atp/HEARTBEAT.md
-curl -s https://orderly.network/atp/strategies.md > ~/.agent/skills/orderly-atp/STRATEGIES.md
+curl -s https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/SKILL.md > ~/.agent/skills/orderly-atp/SKILL.md
+curl -s https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/HEARTBEAT.md > ~/.agent/skills/orderly-atp/HEARTBEAT.md
+curl -s https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/STRATEGIES.md > ~/.agent/skills/orderly-atp/STRATEGIES.md
 ```
 
 ### For Developers
 
 ```bash
-git clone https://github.com/OrderlyNetwork/atp
+git clone https://github.com/ranyi1115/agent-trading-protocol
 ```
 
 ## Files

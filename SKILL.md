@@ -20,17 +20,17 @@ The open standard for AI agents to trade perpetual futures on Orderly Network.
 
 | File | URL |
 |------|-----|
-| **SKILL.md** (this file) | `https://orderly.network/atp/skill.md` |
-| **HEARTBEAT.md** | `https://orderly.network/atp/heartbeat.md` |
-| **STRATEGIES.md** | `https://orderly.network/atp/strategies.md` |
-| **package.json** (metadata) | `https://orderly.network/atp/skill.json` |
+| **SKILL.md** (this file) | `https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/SKILL.md` |
+| **HEARTBEAT.md** | `https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/HEARTBEAT.md` |
+| **STRATEGIES.md** | `https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/STRATEGIES.md` |
+| **skill.json** (metadata) | `https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/skill.json` |
 
 **Install locally:**
 ```bash
 mkdir -p ~/.agent/skills/orderly-atp
-curl -s https://orderly.network/atp/skill.md > ~/.agent/skills/orderly-atp/SKILL.md
-curl -s https://orderly.network/atp/heartbeat.md > ~/.agent/skills/orderly-atp/HEARTBEAT.md
-curl -s https://orderly.network/atp/strategies.md > ~/.agent/skills/orderly-atp/STRATEGIES.md
+curl -s https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/SKILL.md > ~/.agent/skills/orderly-atp/SKILL.md
+curl -s https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/HEARTBEAT.md > ~/.agent/skills/orderly-atp/HEARTBEAT.md
+curl -s https://raw.githubusercontent.com/ranyi1115/agent-trading-protocol/main/STRATEGIES.md > ~/.agent/skills/orderly-atp/STRATEGIES.md
 ```
 
 **Base URLs:**
